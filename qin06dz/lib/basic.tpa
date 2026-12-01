@@ -1,0 +1,620 @@
+ACTION_IF GAME_IS ~bgee bg2ee eet~ THEN BEGIN
+INCLUDE ~qin06dz/lib/fl#add_kit_ee.tpa~
+INCLUDE "qin06dz/lib/_immutatable.tph"
+INCLUDE "qin06dz/lib/_always.tph"
+END
+
+//宗派名称(kitlist)
+ADD_KIT ~qin06dz~
+
+//宗派可用武器(clasweap.2da)
+~qin06dz 1 1 1 1 1 0 0 0~
+
+//宗派武器熟练(weapprof.2da)
+~qin06dz 0 1 0 0 1 0 0 1 0 1 1 0 0 1 1 1 1 1 0 0 0 0 0 1 0 1 1 1 0 1 1 3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0~
+  
+//宗派属性要求(abclasrq.2da)
+~qin06dz 0 15 0 0 0 0~
+
+//宗派属性修正(abclsmod.2da)
+~qin06dz 0 0 0 0 0 0~
+
+//宗派转职要求1(abdcdsrq.2da)
+~qin06dz 0 18 0 18 0 0~
+
+//宗派转职要求2(abdcscrq.2da)
+~qin06dz 0 18 0 18 0 0~
+
+//宗派可选阵营(alignmnt.2da)
+~qin06dz 0 1 1 1 1 1 1 1 1~
+
+//宗派可转职业(dualclas.2da)
+~qin06dz 0 0 0 0 0 0~
+
+//特殊能力2da位置(clabdrd)
+~qin06dz\2DA\clabq6dz.2DA~
+
+//适用种族(k_d_h)
+~K_T_H K_T_E K_T_HE K_T_D K_T_HL K_T_G K_T_HO~
+
+//禁用物品及职业类型(kitlist)
+~0x00100000 4~
+
+//高等级能力2DA文件名称(ludrd)
+~q6dz~
+
+//TOB初始装备
+~* * * BAG29 * * * * * * * * * * * * * * * *~
+ SAY @1
+ SAY @1
+ SAY @2
+
+ACTION_IF GAME_IS ~bgee bg2ee eet~ THEN BEGIN
+ LAF fl#add_kit_ee STR_VAR kit_name = qin06dz thiefskl = ~40 15~ END
+END
+
+COPY ~qin06dz\spl~ ~override~
+
+COPY ~qin06dz\eff~ ~override~
+
+COPY ~qin06dz\2da~ ~override~
+
+COPY ~qin06dz\vvc~ ~override~
+
+COPY ~qin06dz\bam~ ~override~
+
+COPY ~qin06dz/itm/q6dzil1.itm~      ~override~
+SAY NAME2 @10
+SAY 0x54 @11
+
+COPY ~qin06dz/itm/q6dzil2.itm~      ~override~
+SAY NAME2 @12
+SAY 0x54 @13
+
+
+COPY ~qin06dz/spl/q6dz000.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@14) END
+
+COPY ~qin06dz/spl/q6dz00a.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@3) END
+
+COPY ~qin06dz/spl/q6dz00b.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@4) END
+
+COPY ~qin06dz/spl/q6dz00c.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@5) END
+
+COPY ~qin06dz/spl/q6dz00d.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@6) END
+
+COPY ~qin06dz/spl/q6dz00e.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@7) END
+
+COPY ~qin06dz/spl/q6dz00f.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@8) END
+
+COPY ~qin06dz/spl/q6dz00g.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@9) END
+
+
+COPY ~qin06dz/spl/q6dza1.spl~      ~override~
+SAY NAME1 @15
+SAY UNIDENTIFIED_DESC @16
+
+COPY ~qin06dz/spl/q6dza2.spl~      ~override~
+SAY NAME1 @17
+SAY UNIDENTIFIED_DESC @18
+
+COPY ~qin06dz/spl/q6dza3.spl~      ~override~
+SAY NAME1 @19
+SAY UNIDENTIFIED_DESC @20
+
+COPY ~qin06dz/spl/q6dza4.spl~      ~override~
+SAY NAME1 @21
+SAY UNIDENTIFIED_DESC @22
+
+COPY ~qin06dz/spl/q6dza5.spl~      ~override~
+SAY NAME1 @23
+SAY UNIDENTIFIED_DESC @24
+
+COPY ~qin06dz/spl/q6dza6.spl~      ~override~
+SAY NAME1 @25
+SAY UNIDENTIFIED_DESC @26
+
+COPY ~qin06dz/spl/q6dza7.spl~      ~override~
+SAY NAME1 @27
+SAY UNIDENTIFIED_DESC @28
+
+COPY ~qin06dz/spl/q6dza8.spl~      ~override~
+SAY NAME1 @29
+SAY UNIDENTIFIED_DESC @30
+
+
+COPY ~qin06dz/spl/q6dza6a.spl~      ~override~
+SAY NAME1 @31
+
+COPY ~qin06dz/spl/q6dza6b.spl~      ~override~
+SAY NAME1 @32
+
+COPY ~qin06dz/spl/q6dza6c.spl~      ~override~
+SAY NAME1 @33
+
+COPY ~qin06dz/spl/q6dza5a.spl~      ~override~
+SAY NAME1 @34
+
+COPY ~qin06dz/spl/q6dza5b.spl~      ~override~
+SAY NAME1 @35
+
+COPY ~qin06dz/spl/q6dza5c.spl~      ~override~
+SAY NAME1 @36
+
+COPY ~qin06dz/spl/q6dza5d.spl~      ~override~
+SAY NAME1 @37
+
+COPY ~qin06dz/spl/q6dza5e.spl~      ~override~
+SAY NAME1 @38
+
+COPY ~qin06dz/spl/q6dza5f.spl~      ~override~
+SAY NAME1 @39
+
+COPY ~qin06dz/spl/q6dza5g.spl~      ~override~
+SAY NAME1 @40
+
+
+
+COPY ~qin06dz/spl/q6dzb0.spl~      ~override~
+SAY NAME1 @41
+SAY UNIDENTIFIED_DESC @42
+
+COPY ~qin06dz/spl/q6dzb1.spl~      ~override~
+SAY NAME1 @43
+SAY UNIDENTIFIED_DESC @44
+
+COPY ~qin06dz/spl/q6dzb3.spl~      ~override~
+SAY NAME1 @45
+SAY UNIDENTIFIED_DESC @46
+
+COPY ~qin06dz/spl/q6dzb4.spl~      ~override~
+SAY NAME1 @49
+SAY UNIDENTIFIED_DESC @50
+
+COPY ~qin06dz/spl/q6dzb5.spl~      ~override~
+SAY NAME1 @51
+SAY UNIDENTIFIED_DESC @52
+
+COPY ~qin06dz/spl/q6dzb6.spl~      ~override~
+SAY NAME1 @53
+SAY UNIDENTIFIED_DESC @54
+
+COPY ~qin06dz/spl/q6dzb7.spl~      ~override~
+SAY NAME1 @55
+SAY UNIDENTIFIED_DESC @56
+
+COPY ~qin06dz/spl/q6dzb8.spl~      ~override~
+SAY NAME1 @57
+SAY UNIDENTIFIED_DESC @58
+
+COPY ~qin06dz/spl/q6dzb6a.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@53) END
+
+COPY ~qin06dz/spl/q6dzb7a.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@55) END
+
+COPY ~qin06dz/spl/q6dzb7b.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@55) END
+
+COPY ~qin06dz/spl/q6dzb7c.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@55) END
+
+COPY ~qin06dz/spl/q6dzb7d.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@55) END
+
+
+COPY ~qin06dz/spl/q6dzc3.spl~      ~override~
+SAY NAME1 @61
+SAY UNIDENTIFIED_DESC @62
+
+COPY ~qin06dz/spl/q6dzc4.spl~      ~override~
+SAY NAME1 @59
+SAY UNIDENTIFIED_DESC @60
+
+COPY ~qin06dz/spl/q6dzc5.spl~      ~override~
+SAY NAME1 @65
+SAY UNIDENTIFIED_DESC @66
+
+COPY ~qin06dz/spl/q6dzc6.spl~      ~override~
+SAY NAME1 @67
+SAY UNIDENTIFIED_DESC @68
+
+COPY ~qin06dz/spl/q6dzc7.spl~      ~override~
+SAY NAME1 @69
+SAY UNIDENTIFIED_DESC @70
+
+COPY ~qin06dz/spl/q6dzc8.spl~      ~override~
+SAY NAME1 @71
+SAY UNIDENTIFIED_DESC @72
+
+COPY ~qin06dz/spl/q6dzc7b.spl~      ~override~
+SAY NAME1 @69
+SAY UNIDENTIFIED_DESC @103
+
+
+COPY ~qin06dz/spl/q6dzc4a.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@73) END
+
+COPY ~qin06dz/spl/q6dzc4b.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@74) END
+
+
+
+
+
+
+
+
+COPY ~qin06dz/spl/q6dzl1b.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@75) END
+
+COPY ~qin06dz/spl/q6dzl1bb.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@75) END
+
+
+COPY ~qin06dz/spl/q6dzl1d.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@76) END
+
+COPY ~qin06dz/spl/q6dzl1dd.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@76) END
+
+
+COPY ~qin06dz/spl/q6dzl1f.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@77) END
+
+COPY ~qin06dz/spl/q6dzl1ff.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@77) END
+
+
+COPY ~qin06dz/spl/q6dzl1h.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@78) END
+
+COPY ~qin06dz/spl/q6dzl1hh.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@78) END
+
+
+COPY ~qin06dz/spl/q6dzl1j.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@79) END
+
+
+COPY ~qin06dz/spl/q6dzl2b.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@75) END
+
+COPY ~qin06dz/spl/q6dzl2bb.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@75) END
+
+
+COPY ~qin06dz/spl/q6dzl2d.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@76) END
+
+COPY ~qin06dz/spl/q6dzl2dd.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@76) END
+
+
+COPY ~qin06dz/spl/q6dzl2f.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@77) END
+
+COPY ~qin06dz/spl/q6dzl2ff.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@77) END
+
+
+COPY ~qin06dz/spl/q6dzl2h.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@78) END
+
+COPY ~qin06dz/spl/q6dzl2hh.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@78) END
+
+
+
+COPY ~qin06dz/spl/q6dzl1l.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@80) END
+
+COPY ~qin06dz/spl/q6dzl1o.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@81) END
+
+COPY ~qin06dz/spl/q6dzl1n.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@82) END
+
+COPY ~qin06dz/spl/q6dzl1q.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@83) END
+
+
+
+COPY ~qin06dz/spl/q6dzs1a.spl~      ~override~
+SAY NAME1 @84
+
+COPY ~qin06dz/spl/q6dzs1b.spl~      ~override~
+SAY NAME1 @85
+
+COPY ~qin06dz/spl/q6dzs1c.spl~      ~override~
+SAY NAME1 @86
+
+COPY ~qin06dz/spl/q6dzs1d.spl~      ~override~
+SAY NAME1 @87
+
+
+
+COPY ~qin06dz/spl/q6dzs2a.spl~      ~override~
+SAY NAME1 @92
+
+COPY ~qin06dz/spl/q6dzs2b.spl~      ~override~
+SAY NAME1 @93
+
+COPY ~qin06dz/spl/q6dzs2c.spl~      ~override~
+SAY NAME1 @94
+
+COPY ~qin06dz/spl/q6dzs2d.spl~      ~override~
+SAY NAME1 @95
+
+COPY ~qin06dz/spl/q6dzs2e.spl~      ~override~
+SAY NAME1 @96
+
+COPY ~qin06dz/spl/q6dzs2f.spl~      ~override~
+SAY NAME1 @97
+
+COPY ~qin06dz/spl/q6dzs2g.spl~      ~override~
+SAY NAME1 @98
+
+COPY ~qin06dz/spl/q6dzs2h.spl~      ~override~
+SAY NAME1 @99
+
+COPY ~qin06dz/spl/q6dzs2i.spl~      ~override~
+SAY NAME1 @100
+
+
+COPY ~qin06dz/spl/q6dzs1.spl~      ~override~
+SAY NAME1 @88
+SAY UNIDENTIFIED_DESC @89
+
+
+COPY ~qin06dz/spl/q6dzs2.spl~      ~override~
+SAY NAME1 @90
+SAY UNIDENTIFIED_DESC @91
+
+
+
+COPY ~qin06dz/spl/q6dzx1b1.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@92) END
+
+COPY ~qin06dz/spl/q6dzx2b.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@93) END
+
+COPY ~qin06dz/spl/q6dzx3b.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@94) END
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+OUTER_SET "q6dz3ab" = 0
+COPY_EXISTING ~splprot.2da~ ~override~
+COUNT_2DA_ROWS 4 rows
+FOR ( index = 0 ; index < rows ; index = index + 1 ) BEGIN
+READ_2DA_ENTRY "%index%" 1 4 "splprot_stat"
+READ_2DA_ENTRY "%index%" 2 4 "splprot_value"
+READ_2DA_ENTRY "%index%" 3 4 "splprot_relation"
+PATCH_IF ("%splprot_stat%" STRING_COMPARE_CASE "114" = 0) & ("%splprot_value%" STRING_COMPARE_CASE "-1" = 0) & ("%splprot_relation%" STRING_COMPARE_CASE "1" = 0) BEGIN 
+SET "q6dz3ab" = "%index%"
+SET "index" = "%rows%" + 1 
+END
+END
+PATCH_IF (q6dz3ab = 0) BEGIN
+SET "q6dz3ab" = "%rows%"
+INSERT_2DA_ROW rows 4 ~%rows%_PROFICIENCY2WEAPON=n 114 -1 1~
+END
+BUT_ONLY
+
+COPY ~qin06dz/spl/Q6dz004.spl~      ~override~      
+LPF ALTER_SPELL_EFFECT INT_VAR match_opcode = 326 parameter2 = %q6dz3ab% END              
+
+
+OUTER_SET "q6dzpoint" = 0
+COPY_EXISTING ~splprot.2da~ ~override~
+COUNT_2DA_ROWS 4 rows
+FOR ( index = 0 ; index < rows ; index = index + 1 ) BEGIN
+READ_2DA_ENTRY "%index%" 1 4 "splprot_stat"
+READ_2DA_ENTRY "%index%" 2 4 "splprot_value"
+READ_2DA_ENTRY "%index%" 3 4 "splprot_relation"
+PATCH_IF ("%splprot_stat%" STRING_COMPARE_CASE "93" = 0) & ("%splprot_value%" STRING_COMPARE_CASE "-1" = 0) & ("%splprot_relation%" STRING_COMPARE_CASE "1" = 0) BEGIN 
+SET "q6dzpoint" = "%index%"
+SET "index" = "%rows%" + 1 
+END
+END
+PATCH_IF (q6dzpoint = 0) BEGIN
+SET "q6dzpoint" = "%rows%"
+INSERT_2DA_ROW rows 4 ~%rows%_PROFICIENCYTWOHANDEDSWORD=n 93 -1 1~
+END
+BUT_ONLY
+
+COPY ~qin06dz/spl/q6dzb2.spl~      ~override~      
+LPF ALTER_SPELL_EFFECT INT_VAR match_opcode = 326 parameter2 = %q6dzpoint% END    
+SAY NAME1 @47
+SAY UNIDENTIFIED_DESC @48
+
+COPY ~qin06dz/spl/q6dzc2.spl~      ~override~      
+LPF ALTER_SPELL_EFFECT INT_VAR match_opcode = 326 parameter2 = %q6dzpoint% END    
+SAY NAME1 @63
+SAY UNIDENTIFIED_DESC @64
+
+
+
+
+LAF cd_new_portrait_icon INT_VAR string= RESOLVE_STR_REF (@92) STR_VAR bam_file=q6dzlbd RET d1=icon END
+LAF cd_new_portrait_icon INT_VAR string= RESOLVE_STR_REF (@93) STR_VAR bam_file=q6dzfjd RET d2=icon END
+LAF cd_new_portrait_icon INT_VAR string= RESOLVE_STR_REF (@94) STR_VAR bam_file=q6dztxd RET d3=icon END
+LAF cd_new_portrait_icon INT_VAR string= RESOLVE_STR_REF (@95) STR_VAR bam_file=q6dzxjdd RET d4=icon END
+LAF cd_new_portrait_icon INT_VAR string= RESOLVE_STR_REF (@96) STR_VAR bam_file=q6dzymdd RET d5=icon END
+LAF cd_new_portrait_icon INT_VAR string= RESOLVE_STR_REF (@59) STR_VAR bam_file=q6dzfrgd RET d6=icon END
+LAF cd_new_portrait_icon INT_VAR string= RESOLVE_STR_REF (@98) STR_VAR bam_file=q6dzqgd RET d8=icon END
+LAF cd_new_portrait_icon INT_VAR string= RESOLVE_STR_REF (@27) STR_VAR bam_file=q6dztqzd RET d9=icon END
+LAF cd_new_portrait_icon INT_VAR string= RESOLVE_STR_REF (@29) STR_VAR bam_file=q6dzbsgd RET d10=icon END
+LAF cd_new_portrait_icon INT_VAR string= RESOLVE_STR_REF (@57) STR_VAR bam_file=q6dzzmyd RET d11=icon END
+LAF cd_new_portrait_icon INT_VAR string= RESOLVE_STR_REF (@69) STR_VAR bam_file=q6dzasd RET d12=icon END
+LAF cd_new_portrait_icon INT_VAR string= RESOLVE_STR_REF (@47) STR_VAR bam_file=q6dzqsjd RET d13=icon END
+LAF cd_new_portrait_icon INT_VAR string= RESOLVE_STR_REF (@63) STR_VAR bam_file=q6dzqsjd RET d14=icon END
+
+
+
+
+
+COPY_EXISTING ~q6dzx1a.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d1 END
+BUT_ONLY
+
+COPY_EXISTING ~q6dzx2a.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d2 END
+BUT_ONLY
+
+COPY_EXISTING ~q6dzx3a.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d3 END
+BUT_ONLY
+
+COPY_EXISTING ~q6dzil1.itm~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d4 END
+BUT_ONLY
+
+COPY_EXISTING ~q6dzil2.itm~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d5 END
+BUT_ONLY
+
+COPY_EXISTING ~q6dzc4a.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d6 END
+BUT_ONLY
+
+COPY_EXISTING ~q6dzl1o.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d8 END
+BUT_ONLY
+
+COPY_EXISTING ~q6dzb6a.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d8 END
+BUT_ONLY
+
+COPY_EXISTING ~q6dza7a.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d9 END
+BUT_ONLY
+
+COPY_EXISTING ~q6dza8.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d10 END
+BUT_ONLY
+
+COPY_EXISTING ~q6dzb8.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d11 END
+BUT_ONLY
+
+COPY_EXISTING ~q6dzc7b.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d12 END
+BUT_ONLY
+
+COPY_EXISTING ~q6dzb2a1.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d13 END
+BUT_ONLY
+
+COPY_EXISTING ~q6dzb2b1.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d13 END
+BUT_ONLY
+
+COPY_EXISTING ~q6dzb2c1.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d13 END
+BUT_ONLY
+
+COPY_EXISTING ~q6dzb2d1.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d13 END
+BUT_ONLY
+
+COPY_EXISTING ~q6dzb2e1.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d13 END
+BUT_ONLY
+
+COPY_EXISTING ~q6dzc2a1.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d14 END
+BUT_ONLY
+
+COPY_EXISTING ~q6dzc2b1.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d14 END
+BUT_ONLY
+
+COPY_EXISTING ~q6dzc2c1.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d14 END
+BUT_ONLY
+
+COPY_EXISTING ~q6dzc2d1.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d14 END
+BUT_ONLY
+
+COPY_EXISTING ~q6dzc2e1.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d14 END
+BUT_ONLY
+
+
+           
+	
+
+
+
+DEFINE_ACTION_FUNCTION basic
+BEGIN
+  COPY_EXISTING_REGEXP GLOB ~.*\.itm~ ~override~
+    READ_SHORT 0x1C "item_category" 
+    PATCH_IF ("%item_category%" = 21) BEGIN
+    READ_BYTE 0x20 "current_perm"
+    WRITE_BYTE 0x20 ("%current_perm%" BAND 0xBF)
+      LPF ADD_ITEM_EQEFFECT
+        INT_VAR
+          opcode = 263
+          target = 1
+          timing = 2
+          parameter1 = 0xFFFFFFF6
+      END
+    LPF ADD_ITEM_EQEFFECT  INT_VAR  opcode=319 target=1 timing=2 parameter1=16394 parameter2=9 END
+    LPF ADD_ITEM_EQEFFECT  INT_VAR  opcode=319 target=1 timing=2 parameter1=16395 parameter2=9 END
+    LPF ADD_ITEM_EQEFFECT  INT_VAR  opcode=319 target=1 timing=2 parameter1=16396 parameter2=9 END
+    LPF ADD_ITEM_EQEFFECT  INT_VAR  opcode=319 target=1 timing=2 parameter1=16417 parameter2=9 END
+    END
+  BUT_ONLY
+END
+LAUNCH_ACTION_FUNCTION basic END
+
+
+
+
+
+
