@@ -1,0 +1,62 @@
+// ============================================================================
+// 烤鱼版附加修改（2026-12-26）：原文件保持不动，本文件只追加
+// ----------------------------------------------------------------------------
+//   - 子法术描述补全（对应 gsConfigIA u005）：13 个子法术，TRA @2000..@2012
+//   - 二级技能名 ASCII 前缀排序（对应 gsConfigIA u006）：13 个，TRA @2013..@2025
+// ============================================================================
+
+// ---- 子法术描述 ----
+COPY_EXISTING ~q6dzs1a.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2000
+COPY_EXISTING ~q6dzs1b.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2001
+COPY_EXISTING ~q6dzs1c.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2002
+COPY_EXISTING ~q6dzs1d.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2003
+COPY_EXISTING ~q6dzs2d.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2004
+COPY_EXISTING ~q6dzs2f.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2005
+COPY_EXISTING ~q6dzs2a.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2006
+COPY_EXISTING ~q6dzs2e.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2007
+COPY_EXISTING ~q6dzs2g.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2008
+COPY_EXISTING ~q6dzs2b.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2009
+COPY_EXISTING ~q6dzs2h.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2010
+COPY_EXISTING ~q6dzs2c.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2011
+COPY_EXISTING ~q6dzs2i.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2012
+
+// ---- 二级技能名 ASCII 前缀排序 ----
+COPY_EXISTING ~q6dzs1a.spl~ ~override~
+	SAY 0x8 @2013
+COPY_EXISTING ~q6dzs1b.spl~ ~override~
+	SAY 0x8 @2014
+COPY_EXISTING ~q6dzs1c.spl~ ~override~
+	SAY 0x8 @2015
+COPY_EXISTING ~q6dzs1d.spl~ ~override~
+	SAY 0x8 @2016
+COPY_EXISTING ~q6dzs2a.spl~ ~override~
+	SAY 0x8 @2017
+COPY_EXISTING ~q6dzs2b.spl~ ~override~
+	SAY 0x8 @2018
+COPY_EXISTING ~q6dzs2c.spl~ ~override~
+	SAY 0x8 @2019
+COPY_EXISTING ~q6dzs2d.spl~ ~override~
+	SAY 0x8 @2020
+COPY_EXISTING ~q6dzs2e.spl~ ~override~
+	SAY 0x8 @2021
+COPY_EXISTING ~q6dzs2f.spl~ ~override~
+	SAY 0x8 @2022
+COPY_EXISTING ~q6dzs2g.spl~ ~override~
+	SAY 0x8 @2023
+COPY_EXISTING ~q6dzs2h.spl~ ~override~
+	SAY 0x8 @2024
+COPY_EXISTING ~q6dzs2i.spl~ ~override~
+	SAY 0x8 @2025
